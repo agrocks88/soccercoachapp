@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TactiCoach - AI-Powered Soccer Coaching Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Header -->
+    <header class="floating-header">
+        <div class="floating-logo">
+            <i class="fas fa-futbol"></i>
+            TactiCoach
+        </div>
+        <div class="floating-buttons">
+            <button class="btn btn-outline">Sign In</button>
+            <button class="btn btn-primary">Get Started</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Transform Your Soccer Coaching with <span class="gradient-text">AI-Powered Tactics</span></h1>
+                <p>From pre-match analysis to real-time game management, TactiCoach gives you the tactical edge to lead your team to victory.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large">Start Free Trial</button>
+                    <button class="btn btn-outline btn-large">
+                        <i class="fas fa-play"></i>
+                        Watch Demo
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Active Coaches</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Matches Analyzed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">85%</span>
+                        <span class="stat-label">Win Rate Improvement</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hologram-container">
+                    <div class="hologram-ring"></div>
+                    <div class="hologram-ring"></div>
+                    <div class="hologram-ring"></div>
+                    <div class="tactical-display">
+                        <div class="soccer-field">
+                            <div class="field-lines"></div>
+                            <div class="player-dot" style="top: 20%; left: 50%;"></div>
+                            <div class="player-dot" style="top: 40%; left: 30%;"></div>
+                            <div class="player-dot" style="top: 40%; left: 70%;"></div>
+                            <div class="player-dot" style="top: 60%; left: 20%;"></div>
+                            <div class="player-dot" style="top: 60%; left: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Everything You Need to Win</h2>
+                <p>Complete coaching platform from preparation to post-match analysis</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Onboarding -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h3>Quick Onboarding</h3>
+                    <p>Set up your coach profile, team roster, and availability in minutes</p>
+                    <ul class="feature-list">
+                        <li>Team name & age group setup</li>
+                        <li>Player roster management</li>
+                        <li>Competition level configuration</li>
+                        <li>Availability tracking</li>
+                    </ul>
+                </div>
+
+                <!-- Pre-Match Analysis -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>AI Tactical Advisor</h3>
+                    <p>Get intelligent formation recommendations and tactical insights</p>
+                    <ul class="feature-list">
+                        <li>Opponent analysis input</li>
+                        <li>Formation optimization</li>
+                        <li>Player role suggestions</li>
+                        <li>Match strategy planning</li>
+                    </ul>
+                </div>
+
+                <!-- Lineup Builder -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Smart Lineup Builder</h3>
+                    <p>Drag-and-drop interface with AI-powered optimization</p>
+                    <ul class="feature-list">
+                        <li>Visual lineup creation</li>
+                        <li>Auto-optimization based on tactics</li>
+                        <li>Player availability integration</li>
+                        <li>Starting XI & bench management</li>
+                    </ul>
+                </div>
+
+                <!-- Game-Day Manager -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Real-Time Game Management</h3>
+                    <p>Live tactical suggestions and substitution tracking</p>
+                    <ul class="feature-list">
+                        <li>Interactive tactical board</li>
+                        <li>Live match suggestions</li>
+                        <li>Substitution tracker</li>
+                        <li>Quick match notes</li>
+                    </ul>
+                </div>
+
+                <!-- Post-Match Analysis -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-analytics"></i>
+                    </div>
+                    <h3>Post-Match Insights</h3>
+                    <p>Comprehensive analysis with AI-generated tactical reports</p>
+                    <ul class="feature-list">
+                        <li>Match statistics upload</li>
+                        <li>AI tactical analysis</li>
+                        <li>Performance insights</li>
+                        <li>Exportable reports</li>
+                    </ul>
+                </div>
+
+                <!-- Mobile Access -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile-First Design</h3>
+                    <p>Access your tactics anywhere, anytime on any device</p>
+                    <ul class="feature-list">
+                        <li>Responsive design</li>
+                        <li>Offline mode available</li>
+                        <li>Cross-platform sync</li>
+                        <li>Touch-friendly interface</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How TactiCoach Works</h2>
+                <p>Simple 4-step process to tactical excellence</p>
+            </div>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Setup Your Team</h3>
+                        <p>Create your coach profile, add players, and configure team settings</p>
+                        <div class="step-image">
+                            <i class="fas fa-users-cog"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Plan Your Match</h3>
+                        <p>Analyze opponents, get AI tactical recommendations, and build your lineup</p>
+                        <div class="step-image">
+                            <i class="fas fa-chess-board"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Manage Game Day</h3>
+                        <p>Use real-time tactical board and get live suggestions during matches</p>
+                        <div class="step-image">
+                            <i class="fas fa-stopwatch"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Analyze & Improve</h3>
+                        <p>Review AI-generated post-match analysis and refine your tactics</p>
+                        <div class="step-image">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trusted by Coaches Worldwide</h2>
+                <p>See what successful coaches are saying about TactiCoach</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"TactiCoach transformed how I prepare my team. The AI tactical suggestions are incredibly accurate and have improved our win rate by 40%."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨‍🏫</div>
+                        <div class="author-info">
+                            <h4>Marcus Johnson</h4>
+                            <span>U16 Premier League Coach</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"The real-time suggestions during matches are game-changing. I can make tactical adjustments instantly based on AI insights."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩‍🏫</div>
+                        <div class="author-info">
+                            <h4>Sarah Chen</h4>
+                            <span>College Soccer Coach</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Post-match analysis used to take hours. Now I get comprehensive tactical reports in minutes that I can share with my staff."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨‍🏫</div>
+                        <div class="author-info">
+                            <h4>David Rodriguez</h4>
+                            <span>Professional Academy Coach</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simple, Transparent Pricing</h2>
+                <p>Choose the plan that fits your coaching needs</p>
+            </div>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">9</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>Perfect for individual coaches</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Up to 3 teams</li>
+                        <li><i class="fas fa-check"></i> Basic AI tactical suggestions</li>
+                        <li><i class="fas fa-check"></i> Lineup builder</li>
+                        <li><i class="fas fa-check"></i> Match notes</li>
+                        <li><i class="fas fa-times"></i> Advanced analytics</li>
+                    </ul>
+                    <button class="btn btn-outline">Start Free Trial</button>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <div class="badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Pro</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">29</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>For serious coaches and small clubs</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Unlimited teams</li>
+                        <li><i class="fas fa-check"></i> Advanced AI tactical advisor</li>
+                        <li><i class="fas fa-check"></i> Real-time game management</li>
+                        <li><i class="fas fa-check"></i> Post-match analysis</li>
+                        <li><i class="fas fa-check"></i> Exportable reports</li>
+                    </ul>
+                    <button class="btn btn-primary">Start Free Trial</button>
+                </div>
+                
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Elite</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">99</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <p>For professional clubs and academies</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Everything in Pro</li>
+                        <li><i class="fas fa-check"></i> Multi-coach collaboration</li>
+                        <li><i class="fas fa-check"></i> Custom integrations</li>
+                        <li><i class="fas fa-check"></i> Priority support</li>
+                        <li><i class="fas fa-check"></i> White-label options</li>
+                    </ul>
+                    <button class="btn btn-outline">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Coaching?</h2>
+                <p>Join thousands of coaches who are already winning more matches with TactiCoach</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary btn-large">Start 14-Day Free Trial</button>
+                    <button class="btn btn-outline btn-large">Schedule Demo</button>
+                </div>
+                <p class="cta-note">No credit card required • Cancel anytime • Setup in 5 minutes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-futbol"></i>
+                        <span>TactiCoach</span>
+                    </div>
+                    <p>AI-powered soccer coaching platform for tactical excellence.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#">API</a></li>
+                        <li><a href="#">Updates</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Tutorials</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Status</a></li>
+                        <li><a href="#">Privacy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 TactiCoach. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

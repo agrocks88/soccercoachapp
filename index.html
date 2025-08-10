@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TactiCoach - AI Soccer Coaching Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- App Container -->
+    <div id="app" class="app-container">
+        
+        <!-- Navigation -->
+        <nav class="app-nav">
+            <div class="nav-brand">
+                <i class="fas fa-brain"></i>
+                <span>TactiCoach</span>
+            </div>
+            <div class="nav-menu">
+                <button class="nav-btn active" data-section="dashboard">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>Dashboard</span>
+                </button>
+                <button class="nav-btn" data-section="matches">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Matches</span>
+                </button>
+                <button class="nav-btn" data-section="players">
+                    <i class="fas fa-users"></i>
+                    <span>Players</span>
+                </button>
+                <button class="nav-btn" data-section="tactics">
+                    <i class="fas fa-chess-board"></i>
+                    <span>Tactics</span>
+                </button>
+                <button class="nav-btn" data-section="analysis">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Analysis</span>
+                </button>
+            </div>
+            <div class="nav-profile">
+                <div class="profile-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            
+            <!-- Onboarding Section -->
+            <section id="onboarding" class="section onboarding-section">
+                <div class="section-header">
+                    <h1>Welcome to TactiCoach</h1>
+                    <p>Let's set up your coaching profile to get started</p>
+                </div>
+                
+                <div class="onboarding-steps">
+                    <div class="step-indicator">
+                        <div class="step active" data-step="1">
+                            <span>1</span>
+                            <label>Profile</label>
+                        </div>
+                        <div class="step" data-step="2">
+                            <span>2</span>
+                            <label>Team</label>
+                        </div>
+                        <div class="step" data-step="3">
+                            <span>3</span>
+                            <label>Players</label>
+                        </div>
+                    </div>
+
+                    <div class="step-content">
+                        <!-- Step 1: Profile -->
+                        <div class="step-panel active" data-panel="1">
+                            <h3>Create Your Coach Profile</h3>
+                            <form class="profile-form">
+                                <div class="form-group">
+                                    <label>Full Name</label>
+                                    <input type="text" id="coachName" placeholder="Enter your name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Email</label>
+                                    <input type="email" id="coachEmail" placeholder="your@email.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Experience Level</label>
+                                    <select id="experienceLevel">
+                                        <option value="beginner">Beginner (0-2 years)</option>
+                                        <option value="intermediate">Intermediate (3-5 years)</option>
+                                        <option value="advanced">Advanced (5+ years)</option>
+                                        <option value="professional">Professional</option>
+                                    </select>
+                                </div>
+                                <button type="button" class="btn btn-primary next-step" data-next="2">Continue</button>
+                            </form>
+                        </div>
+
+                        <!-- Step 2: Team -->
+                        <div class="step-panel" data-panel="2">
+                            <h3>Set Up Your Team</h3>
+                            <form class="team-form">
+                                <div class="form-group">
+                                    <label>Team Name</label>
+                                    <input type="text" id="teamName" placeholder="Enter team name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Age Group</label>
+                                    <select id="ageGroup">
+                                        <option value="u8">U8</option>
+                                        <option value="u10">U10</option>
+                                        <option value="u12">U12</option>
+                                        <option value="u14">U14</option>
+                                        <option value="u16">U16</option>
+                                        <option value="u18">U18</option>
+                                        <option value="adult">Adult</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Competition Level</label>
+                                    <select id="competitionLevel">
+                                        <option value="recreational">Recreational</option>
+                                        <option value="competitive">Competitive</option>
+                                        <option value="elite">Elite/Academy</option>
+                                        <option value="professional">Professional</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Preferred Formation</label>
+                                    <select id="formation">
+                                        <option value="4-3-3">4-3-3</option>
+                                        <option value="4-4-2">4-4-2</option>
+                                        <option value="3-5-2">3-5-2</option>
+                                        <option value="4-2-3-1">4-2-3-1</option>
+                                        <option value="5-3-2">5-3-2</option>
+                                    </select>
+                                </div>
+                                <div class="form-actions">
+                                    <button type="button" class="btn btn-outline prev-step" data-prev="1">Back</button>
+                                    <button type="button" class="btn btn-primary next-step" data-next="3">Continue</button>
+                                </div>
+                            </form>
+                        </div>
+
+                        <!-- Step 3: Players -->
+                        <div class="step-panel" data-panel="3">
+                            <h3>Add Your Players</h3>
+                            <div class="player-adder">
+                                <input type="text" id="playerName" placeholder="Player name">
+                                <select id="playerPosition">
+                                    <option value="">Select position</option>
+                                    <option value="GK">Goalkeeper</option>
+                                    <option value="RB">Right Back</option>
+                                    <option value="CB">Center Back</option>
+                                    <option value="LB">Left Back</option>
+                                    <option value="CDM">Defensive Mid</option>
+                                    <option value="CM">Central Mid</option>
+                                    <option value="CAM">Attacking Mid</option>
+                                    <option value="RW">Right Wing</option>
+                                    <option value="LW">Left Wing</option>
+                                    <option value="ST">Striker</option>
+                                </select>
+                                <button type="button" class="btn btn-secondary" id="addPlayer">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                            <div class="players-list" id="playersList"></div>
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-outline prev-step" data-prev="2">Back</button>
+                                <button type="button" class="btn btn-primary" id="completeOnboarding">Complete Setup</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard Section -->
+            <section id="dashboard" class="section dashboard-section">
+                <div class="section-header">
+                    <h1>Dashboard</h1>
+                    <p>Your tactical command center</p>
+                </div>
+
+                <div class="dashboard-grid">
+                    <div class="dashboard-card upcoming-match">
+                        <h3>Next Match</h3>
+                        <div class="match-preview">
+                            <div class="team home">
+                                <span class="team-name" id="dashboardTeamName">Your Team</span>
+                            </div>
+                            <div class="vs">VS</div>
+                            <div class="team away">
+                                <span class="team-name" id="nextOpponent">TBD</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" id="prepareMatch">Prepare Match</button>
+                    </div>
+
+                    <div class="dashboard-card recent-activity">
+                        <h3>Recent Activity</h3>
+                        <div class="activity-list" id="activityList">
+                            <div class="activity-item">
+                                <i class="fas fa-plus-circle"></i>
+                                <span>Team setup completed</span>
+                                <time>Just now</time>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card ai-insights">
+                        <h3>AI Insights</h3>
+                        <div class="insight-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <p>Your team has strong attacking potential. Consider a 4-3-3 formation to maximize width.</p>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-card quick-actions">
+                        <h3>Quick Actions</h3>
+                        <div class="action-buttons">
+                            <button class="action-btn" data-action="new-match">
+                                <i class="fas fa-plus"></i>
+                                <span>New Match</span>
+                            </button>
+                            <button class="action-btn" data-action="add-player">
+                                <i class="fas fa-user-plus"></i>
+                                <span>Add Player</span>
+                            </button>
+                            <button class="action-btn" data-action="view-tactics">
+                                <i class="fas fa-chess-board"></i>
+                                <span>Tactics</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pre-Match Section -->
+            <section id="pre-match" class="section pre-match-section">
+                <div class="section-header">
+                    <h1>Pre-Match Preparation</h1>
+                    <p>Plan your strategy for upcoming matches</p>
+                </div>
+
+                <div class="pre-match-container">
+                    <div class="match-setup">
+                        <h3>Match Details</h3>
+                        <form class="match-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Opponent</label>
+                                    <input type="text" id="opponentName" placeholder="Enter opponent team name">
+                                </div>
+                                <div class="form-group">
+                                    <label>Match Date</label>
+                                    <input type="datetime-local" id="matchDate">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Competition</label>
+                                <input type="text" id="competition" placeholder="e.g., League Match, Tournament">
+                            </div>
+                            <div class="form-group">
+                                <label>Opponent Notes</label>
+                                <textarea id="opponentNotes" placeholder="Add notes about opponent's strengths, weaknesses, recent form..."></textarea>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="ai-recommendations">
+                        <h3>AI Tactical Advisor</h3>
+                        <div class="recommendation-card">
+                            <h4>Recommended Formation</h4>
+                            <div class="formation-display">
+                                <div class="formation-visual" id="formationVisual">
+                                    <!-- Formation will be rendered here -->
+                                </div>
+                                <div class="formation-info">
+                                    <h5 id="formationName">4-3-3</h5>
+                                    <p id="formationDesc">Balanced attack with strong wing play</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tactical-tips">
+                            <h4>Key Tactics</h4>
+                            <ul id="tacticalTips">
+                                <li>Exploit opponent's weak left flank</li>
+                                <li>High press in first 20 minutes</li>
+                                <li>Quick transitions through midfield</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="lineup-builder">
+                        <h3>Lineup Builder</h3>
+                        <div class="formation-selector">
+                            <label>Formation:</label>
+                            <select id="formationSelect">
+                                <option value="4-3-3">4-3-3</option>
+                                <option value="4-4-2">4-4-2</option>
+                                <option value="3-5-2">3-5-2</option>
+                                <option value="4-2-3-1">4-2-3-1</option>
+                            </select>
+                        </div>
+                        <div class="lineup-container">
+                            <div class="pitch" id="tacticalPitch">
+                                <!-- Players will be positioned here -->
+                            </div>
+                            <div class="bench">
+                                <h4>Bench</h4>
+                                <div class="bench-players" id="benchPlayers"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="match-actions">
+                    <button class="btn btn-outline" id="saveMatchPlan">Save Plan</button>
+                    <button class="btn btn-primary" id="startMatch">Start Match</button>
+                </div>
+            </section>
+
+            <!-- Match Day Section -->
+            <section id="match-day" class="section match-day-section">
+                <div class="match-header">
+                    <div class="match-info">
+                        <h2 id="matchTitle">Match Day</h2>
+                        <div class="score-display">
+                            <span class="team home" id="homeTeam">Your Team</span>
+                            <span class="score" id="liveScore">0 - 0</span>
+                            <span class="team away" id="awayTeam">Opponent</span>
+                        </div>
+                        <div class="match-timer">
+                            <span id="matchTime">00:00</span>
+                        </div>
+                    </div>
+                    <div class="match-controls">
+                        <button class="btn btn-secondary" id="pauseMatch">
+                            <i class="fas fa-pause"></i>
+                        </button>
+                        <button class="btn btn-primary" id="addEvent">
+                            <i class="fas fa-plus"></i>
+                            Add Event
+                        </button>
+                    </div>
+                </div>
+
+                <div class="match-interface">
+                    <div class="tactical-board">
+                        <h3>Live Tactical Board</h3>
+                        <div class="live-pitch" id="livePitch">
+                            <!-- Live player positions -->
+                        </div>
+                    </div>
+
+                    <div class="match-sidebar">
+                        <div class="ai-suggestions">
+                            <h4>AI Suggestions</h4>
+                            <div class="suggestion-list" id="suggestionList">
+                                <div class="suggestion">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <p>Consider pressing higher - opponent building from back</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="substitution-tracker">
+                            <h4>Substitutions</h4>
+                            <div class="sub-list" id="subList">
+                                <!-- Substitution tracking -->
+                            </div>
+                            <button class="btn btn-secondary" id="makeSubstitution">Make Sub</button>
+                        </div>
+
+                        <div class="match-events">
+                            <h4>Match Events</h4>
+                            <div class="events-list" id="eventsList">
+                                <!-- Live events -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Post-Match Section -->
+            <section id="post-match" class="section post-match-section">
+                <div class="section-header">
+                    <h1>Post-Match Analysis</h1>
+                    <p>Review and analyze match performance</p>
+                </div>
+
+                <div class="analysis-container">
+                    <div class="match-summary">
+                        <h3>Match Summary</h3>
+                        <div class="summary-card">
+                            <div class="final-score">
+                                <span class="team home" id="finalHomeTeam">Your Team</span>
+                                <span class="score" id="finalScore">0 - 0</span>
+                                <span class="team away" id="finalAwayTeam">Opponent</span>
+                            </div>
+                            <div class="match-stats">
+                                <div class="stat">
+                                    <span class="label">Possession</span>
+                                    <span class="value" id="possession">55%</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="label">Shots</span>
+                                    <span class="value" id="shots">12</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="label">Corners</span>
+                                    <span class="value" id="corners">6</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ai-analysis">
+                        <h3>AI Tactical Analysis</h3>
+                        <div class="analysis-report">
+                            <div class="report-section">
+                                <h4>What Worked Well</h4>
+                                <ul id="whatWorked">
+                                    <li>High press was effective in first half</li>
+                                    <li>Wing play created multiple chances</li>
+                                </ul>
+                            </div>
+                            <div class="report-section">
+                                <h4>Areas for Improvement</h4>
+                                <ul id="improvements">
+                                    <li>Defensive transitions need work</li>
+                                    <li>Final third decision making</li>
+                                </ul>
+                            </div>
+                            <div class="report-section">
+                                <h4>Next Match Recommendations</h4>
+                                <ul id="recommendations">
+                                    <li>Consider 4-2-3-1 for better midfield control</li>
+                                    <li>Work on defensive shape in training</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="export-options">
+                        <h3>Export & Share</h3>
+                        <div class="export-buttons">
+                            <button class="btn btn-secondary" id="exportPDF">
+                                <i class="fas fa-file-pdf"></i>
+                                Export PDF Report
+                            </button>
+                            <button class="btn btn-secondary" id="exportStats">
+                                <i class="fas fa-table"></i>
+                                Export Stats
+                            </button>
+                            <button class="btn btn-primary" id="nextMatchPrep">
+                                <i class="fas fa-arrow-right"></i>
+                                Prepare Next Match
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <h3>Initializing Tactical System...</h3>
+            <p>Loading AI neural networks</p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
